@@ -1,0 +1,1 @@
+# Content-Generation-using-Llama-2-Chat-70B-and-AWS-Bedrock-Generative-AI-Application
